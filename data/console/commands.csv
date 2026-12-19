@@ -1,0 +1,2 @@
+command,class,tags,syntax,help
+ActivateAllGates,data.scripts.frogpilot.FPActivateAllGates,cheat,ActivateAllGates,"Test saves only. Unlocks standard gate travel and scans all standard gates. Reports usable Bifrost gates."

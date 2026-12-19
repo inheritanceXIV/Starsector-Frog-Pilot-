@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/inheritanceXIV/Starsector-Frog-Pilot-/main/FrogPilot.version",
+  "modName": "Frog Pilot",
+  "modThreadId": "",
+  "modVersion": {
+    "major": 1,
+    "minor": 0,
+    "patch": 6
+  },
+  "directDownloadURL": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/releases/latest/download/FrogPilot.zip",
+  "changelogURL": "https://raw.githubusercontent.com/inheritanceXIV/Starsector-Frog-Pilot-/main/CHANGELOG.md"
+}

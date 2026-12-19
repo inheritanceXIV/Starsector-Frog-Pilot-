@@ -1,0 +1,88 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+fp_header,Frog Pilot,Header,Frog Pilot,,,,,
+fp_enabled,Enabled,Boolean,true,,"Steers your fleet while it's flying itself to something that's switched on in the Targets tab. By default that's planets, colonies, stars, stations, warning beacons, abyss objects, jump points, gates and star systems. Holding a mouse button, the go-slow key, Sensor Burst or Interdiction Pulse gives you control back for that moment.",,,
+fp_stormHeader,Hyperspace storms,Header,Hyperspace storms,,,,,
+fp_storms,Slow down in storms,Boolean,true,,"Slows down inside and just ahead of storming or signaling cells, then burns back up after. The game doesn't strike fleets that are moving slowly. Also works for Random Assortment of Things' storms in the Abyssal Depths.",,,
+fp_stormDetour,Steer around storms,Boolean,true,,"Goes around a storm on the way to the target if the detour is short enough. Otherwise it just slows down and goes through. Once it's in a storm or has to slow down for one, it goes straight through and doesn't hunt for a way around.",,,
+fp_stormDetourShare,Storm detour limit (percent of the leg),Int,15,,"The most extra distance a detour around a storm can add, as a percent of the distance to the target.",0,100,
+fp_stormRoute,Go around deep hyperspace,Boolean,true,,"On a long hyperspace leg, it plans the way around deep hyperspace (the clouds storms happen in) if that gets you there quicker than crawling through. It won't add more distance than the detour limit above.",,,
+fp_slipHeader,Slipstreams,Header,Slipstreams,,,,,
+fp_slipExit,Correct drift after a slipstream,Boolean,true,,"After leaving a slipstream, it fights the sideways speed first and then turns back to the target right away.",,,
+fp_slipUse,Use slipstreams,Boolean,true,,"Hops on a nearby slipstream when it flows toward the target and saves time, and gets off where the trip ends up shortest. Turned off, it won't hop on, but it still gets off a stream you end up in at the best point.",,,
+fp_slipAngle,Slipstream angle limit (degrees),Int,45,,The biggest angle between the stream's flow and the direction to the target where it'll still get on.,5,90,
+fp_slipSaving,Slipstream least saving (percent),Int,10,,It only gets on a slipstream when the trip takes at least this percent less time.,5,90,
+fp_slipReverse,Use Reverse Polarity,Boolean,true,,"If you have the ability, it turns Reverse Polarity on before entering or crossing a slipstream that flows away from the target, and off after leaving. Outside a slipstream that's free. If you turn it off yourself, it stays off until your next target.",,,
+fp_slipReverseInside,Reverse Polarity inside a slipstream,Boolean,true,,"Also turns Reverse Polarity on inside a slipstream that's carrying you away from the target. That costs fuel and CR like doing it by hand, so it's skipped when a ship's CR is below the cost.",,,
+fp_slipAvoid,Keep out of wrong-way slipstreams,Boolean,true,,"Without a usable Reverse Polarity, it stays out of a slipstream on the way that doesn't flow toward the target. If the target's on this side it goes along the edge. If it's across, it crosses straight over at a gap or the weakest spot near the way, with Sustained Burn off.",,,
+fp_hazardHeader,Hazards,Header,Hazards,,,,,
+fp_hazards,Steer around hazards,Boolean,true,,"Steers around star coronas, black hole event horizons and stars (pulsar beams aren't steered around). If what you're flying to sits inside a corona, it goes around the edge to the point nearest it and cuts straight in from there. Sustained Burn goes off for the way in, because a corona's wind pushes harder than a fleet can thrust with it on. It also keeps clear of where Industrial Evolution mortar shells are about to land, and dodges IndEvo meteors headed its way. If your course is to a star, a black hole or a point inside a corona, it stops outside and ends the course there.",,,
+fp_hazardMargin,Hazard margin (units),Int,300,,"Extra distance it keeps from hazards and stars, on top of the fleet's radius.",0,3000,
+fp_asteroidsSlow,Slow down in asteroid belts and fields,Boolean,true,,"Slows down inside asteroid belts and fields, starting at braking distance before them, then burns back up after. Slow-moving fleets don't take asteroid impacts. Also works for Industrial Evolution minefields that aren't friendly to you.",,,
+fp_asteroidDetour,Go around asteroid belts and fields when that's faster,Boolean,true,,"If going around the outside of a belt or field at full speed beats crawling through it, it goes around. If you're already in a belt and the way out and around is faster, it heads out. Needs the slow-down above.",,,
+fp_windBurn,Burn out of coronas and pulsar beams,Boolean,true,,"If a corona, a black hole or a pulsar beam holds the fleet back so it can't get closer to the target for 4 seconds, it turns Sustained Burn off for full acceleration. If that's not enough, it uses Emergency Burn, but only when every ship has the CR for it, so nothing takes damage. With SEEKER's Enhanced Emergency Burn, it uses that one.",,,
+fp_pulsarEscape,Transverse Jump out of pulsar beams,Boolean,true,,"If a pulsar beam still holds the fleet after normal burn and Emergency Burn (or those can't be used), it uses Transverse Jump to get out into hyperspace. That costs fuel and CR like doing it by hand. It won't do it while you have Go Dark on. If your target is in that same system, the course gets cleared once you're out, so it doesn't fly you straight back into the beam.",,,
+fp_fleetHeader,Hostile fleets,Header,Hostile fleets,,,,,
+fp_fleets,Steer around stronger hostile fleets,Boolean,true,,"Steers around hostile fleets you can see, that can see you and that are stronger than you. It'll fly straight past weaker ones.",,,
+fp_fleetMargin,Strength margin,Double,1.0,,A hostile fleet counts as stronger when its effective strength is above yours times this number.,0.1,10,
+fp_fleetClearance,Fleet clearance (units),Int,800,,"How far it stays from stronger hostile fleets, added to both fleets' radii.",0,5000,
+fp_sbHeader,Sustained Burn,Header,Sustained Burn,,,,,
+fp_keepSB,Use Sustained Burn,Boolean,true,,"Turns Sustained Burn on for trips longer than 2000 units and 11 seconds, and back on if the game or another ability turned it off. Also while riding a slipstream with the flow (it goes off when you leave the stream). Not while slowing down, near a slipstream or with a stronger hostile fleet close by. If you turn it off yourself, it stays off until your next target (a laid-in course counts as one target). With SEEKER's Enhanced Sustained Burn, it uses that one. In the Abyssal Depths it uses RAT's Abyssal Burn, and leaves it on while slowing down for storms.",,,
+fp_jumpHeader,Jumps and gates,Header,Jumps and gates,,,,,
+fp_autoJump,Jump without the dialog,Boolean,true,,"Jumps into and out of star systems without the jump dialog. You'll still get the dialog when the game would warn you about hostile fleets at the exit, need a manual transponder decision, or you're short on fuel, and for wormholes, unstable jump points and jump points with more than one exit. Fuel and jump pay are the same as a normal jump.",,,
+fp_holdAfterJump,Wait after a Transverse Jump,Boolean,true,,"After you use Transverse Jump yourself, your course stays laid in but the fleet waits where it comes out until you resume it (the autopilot key, or click the target).",,,
+fp_jumpPulsarWait,Wait out pulsar beams at jump points,Boolean,true,,"If the other side of a jump point, gravity well or wormhole terminus is in a pulsar beam, the fleet stops short of it and waits until the beam has turned past, then jumps. After 10 days it jumps anyway.",,,
+fp_gates,Route through gates,Boolean,true,,"Compare fuel for direct travel and nearby eligible gate, Bifrost and wormhole routes. Keep the original jump safety checks.",,,
+fp_bifrost,Use the Bifrost network,Boolean,true,,"With AoTD Vaults of Knowledge and a Bifrost Control Center on a colony, gate routes also use Bifrost gates. The gate you go in through has to be supplied and not cooling down, and the one you come out of just can't be used already, same as in AoTD. A Bifrost transit costs no fuel and puts both gates on a 30-day cooldown, unless a hypershunt powers them.",,,
+fp_wormholes,Use wormholes,Boolean,true,,"With the Wormhole Scanner, gate routes also go through your wormhole termini when that saves fuel. It goes through without the dialog at the game's wormhole fuel cost, and it skips a terminus that's still unstable. If your transponder is off, it won't route you to a terminus in a system with markets.",,,
+fp_gatesNoPulsar,Skip gates in pulsar systems,Boolean,true,,"Gate routes won't use a gate in a system with a pulsar (game gates, gate beacons and Bifrost gates), since coming out there can drop you right in the beam.",,,
+fp_acHeader,Auto Colonies,Header,Auto Colonies,,,,,
+fp_capitalHotkey,Capital key,Keycode,199,,"Lays in a course for your Auto Colonies capital when you hit it on the campaign map, from anywhere (another system, hyperspace). It's a normal course, so the autopilot flies it like any other. If the capital's been captured, it goes to the colony Auto Colonies is using in its place. The key is only used when Auto Colonies is running.",,,
+fp_logHeader,Log,Header,Log,,,,,
+fp_debug,Debug log,Boolean,false,,"Writes each steering change, why it isn't steering, the obstacles it found for each target and a status line every 10 seconds to starsector.log. Nothing shows up on screen.",,,
+fp_tHeader,Targets,Header,Targets,,,,,Targets
+fp_tText,,Text,"Turn the autopilot on or off for each kind of thing you can fly to. It goes by what you're flying to right now, so on a course to another system, the jump points on the way count as jump points. For anything you switch off, it still goes around coronas, stars and black holes in a star system (with Steer around hazards on), and does nothing else.",,,,,Targets
+fp_tBodiesHeader,Planets and stars,Header,Planets and stars,,,,,Targets
+fp_tPlanets,Planets,Boolean,true,,"Planets, moons and gas giants that don't have a colony.",,,Targets
+fp_tColonies,Colonies,Boolean,true,,"Planets with a colony on them, yours or anybody else's.",,,Targets
+fp_tStars,Stars and black holes,Boolean,true,,"Stars, neutron stars and black holes.",,,Targets
+fp_tStationsHeader,Stations,Header,Stations,,,,,Targets
+fp_tStationsOn,Stations,Boolean,true,,"Stations with a market (faction stations, pirate and Pather bases, your own, etc.), plus any other station that isn't listed below.",,,Targets
+fp_tAbandoned,Abandoned stations,Boolean,false,,"The game's abandoned stations, the ones you can use for storage, plus the empty ones like the old research station in Tia-Taxet.",,,Targets
+fp_tResearch,Research stations,Boolean,false,,Derelict research stations you can salvage.,,,Targets
+fp_tMining,Mining stations,Boolean,false,,Derelict mining stations you can salvage.,,,Targets
+fp_tHabitats,Orbital habitats,Boolean,false,,Derelict orbital habitats you can salvage.,,,Targets
+fp_tSalvageHeader,Salvage,Header,Salvage,,,,,Targets
+fp_tWrecks,Derelict ships,Boolean,false,,Derelict ships you can salvage or recover.,,,Targets
+fp_tCaches,Caches and cargo pods,Boolean,false,,"Supply, equipment, weapon and technology caches, and cargo pods.",,,Targets
+fp_tDebris,Debris fields,Boolean,false,,Debris fields you can salvage.,,,Targets
+fp_tProbes,Survey probes,Boolean,false,,Domain-era survey probes.,,,Targets
+fp_tSurveyShips,Survey ships,Boolean,false,,Derelict Domain-era survey ships.,,,Targets
+fp_tMotherships,Motherships,Boolean,false,,Derelict Domain-era motherships.,,,Targets
+fp_tCryosleepers,Cryosleepers,Boolean,false,,Domain-era cryosleepers.,,,Targets
+fp_tGatehaulers,Gatehaulers,Boolean,false,,Derelict gatehaulers.,,,Targets
+fp_tHypershunts,Coronal hypershunts,Boolean,false,,Coronal hypershunts at stars.,,,Targets
+fp_tSalvage,Other salvage,Boolean,false,,"Stuff you can salvage that doesn't fit another switch, like Industrial Evolution's derelict stations and other mods' derelicts.",,,Targets
+fp_tObjectsHeader,Other objects,Header,Other objects,,,,,Targets
+fp_tObjectives,"Relays, buoys and arrays",Boolean,false,,"Comm relays, nav buoys and sensor arrays, makeshift ones too.",,,Targets
+fp_tStable,Stable locations,Boolean,false,,"Stable locations where you can build a relay, buoy or array.",,,Targets
+fp_tBeaconsOn,Warning beacons,Boolean,true,,The warning beacons in hyperspace next to dangerous systems.,,,Targets
+fp_tAbyss,Abyss objects,Boolean,true,,"Anything out in abyssal hyperspace, like abyssal lights, wrecks, caches and beacons, plus everything in Random Assortment of Things' Abyssal Depths. It slows down for the storms out there the same as anywhere else.",,,Targets
+fp_tOther,Everything else,Boolean,false,,"Anything that doesn't fit the other switches, like objects from other mods.",,,Targets
+fp_tTravelHeader,Travel,Header,Travel,,,,,Targets
+fp_tJumpPoints,Jump points,Boolean,true,,Jump points and wormhole termini.,,,Targets
+fp_tGates,Gates,Boolean,true,,"Gates, gate beacons and Bifrost gates.",,,Targets
+fp_tSystems,Star systems and map points,Boolean,true,,"A course to a star system, or to a spot you picked on the map.",,,Targets
+fp_tFleetsHeader,Fleets,Header,Fleets,,,,,Targets
+fp_tHostile,Hostile fleets,Boolean,false,,"Fleets that are hostile to you, battlestations included.",,,Targets
+fp_tFleets,Other fleets,Boolean,false,,"Neutral and friendly fleets, like traders, patrols and your own fleets.",,,Targets
+fp_queue,Enable waypoint queue,Boolean,true,,Queue static destinations using Ctrl + right-click. Ordinary right-click starts or replaces a single stop.,,,Waypoints
+fp_capacity,Queue capacity,Int,10,,Maximum number of stops including the active destination. Lowering the limit preserves existing stops.,1,15,Waypoints
+fp_panel,Show queue panel,Boolean,true,,"Show queue status, removal and drag controls in the upper right.",,,Waypoints
+fp_transponder,Automatic transponder,Boolean,true,,"Turn on for queued system entries and off when leaving. Show the prompt if activation would expose hostile actions.",,,Waypoints
+fp_skip,Skip unreachable destinations,Boolean,true,,Skip missing destinations and confirmed routing failures. Low fuel always preserves the stop.,,,Waypoints
+fp_colonies,Open destination dialogs,Boolean,true,,Open the destination interaction on arrival. Complete the stop when the dialog opens and continue after it closes.,,,Waypoints
+fp_sectorRoute,Sector route display,Int,2,,"0 disables extra segments, 1 shows the next route, 2 shows all predicted routes.",0,2,Routes
+fp_systemRoute,Show in-system routes,Boolean,true,,Project route segments onto the local system map.,,,Routes
+fp_connections,Show transit markers,Boolean,true,,Draw circles between transit endpoints. Bifrost connections use cyan.,,,Routes
+fp_colors,Color course arrows,Boolean,true,,"Green for destinations, orange for gates, blue for Bifrost and red for low fuel.",,,Routes
+fp_warnings,Fuel shortage messages,Boolean,true,,Show a campaign message on fuel hold. Press A to attempt the leg.,,,Routes

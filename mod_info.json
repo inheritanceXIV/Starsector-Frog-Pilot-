@@ -1,0 +1,27 @@
+{
+  "id": "frog_pilot",
+  "name": "Frog Pilot",
+  "author": "Frog Pilot project (based on Auto-er Pilot by Mjolniar)",
+  "version": "1.0.6",
+  "description": "Plan up to 15 waypoints, manage them from the top-right panel and see your route on the map. Frog Pilot steers around hazards and compares direct travel with nearby gate and Bifrost routes by fuel cost. Based on Auto-er Pilot, AutoWaypoint and Autopilot With Gates.",
+  "gameVersion": "0.98.5a-RC10",
+  "utility": true,
+  "jars": [
+    "jars/FrogPilot.jar"
+  ],
+  "modPlugin": "data.scripts.frogpilot.FPModPlugin",
+  "dependencies": [
+    {
+      "id": "lw_lazylib",
+      "name": "LazyLib"
+    },
+    {
+      "id": "patchlib",
+      "name": "! PatchLib !"
+    },
+    {
+      "id": "staruilib",
+      "name": "StarUILib"
+    }
+  ]
+}
